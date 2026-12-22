@@ -1,28 +1,38 @@
-# Spotify Clone 🎧
+# Spotify Clone
 
-This project is a Spotify UI clone built using **React + Vite** with Tailwind CSS for styling.
+A Spotify-style music player built with React, Vite and Tailwind CSS.
 
----
+## Features
+- Sidebar and home page with albums and songs
+- Album pages
+- Play, pause, previous and next
+- Seek bar with current time and song length
 
-## Project Stack
+## Tech
+React 19, React Router, Vite, Tailwind CSS, ESLint
 
-- **Vite** – Fast frontend tooling
-- **React** – UI library
-- **Tailwind CSS** – Utility-first CSS
-- **ESLint** – Linting
+## Run it
+You need Node.js 18 or newer.
 
----
+```bash
+npm install
+npm run dev
+```
+Then open the address shown in the terminal (usually http://localhost:5173).
 
-## Dev Info (from original Vite template)
+Other commands: `npm run build`, `npm run preview`, `npm run lint`.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project layout
+```
+src/
+  components/   Sidebar, Navbar, Player, Display, album and song cards
+  context/      PlayerContext (playback state and controls)
+  assets/       images, audio and song data (assets.js)
+```
 
-Currently, two official plugins are available:
+> A learning project. Not affiliated with Spotify.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-### Expanding the ESLint configuration
+## Author
 
-If you are developing a production application, we recommend using TypeScript and enabling type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-
+Annarapu Virupaksh ([@vickysaii](https://github.com/vickysaii))
