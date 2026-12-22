@@ -1,38 +1,53 @@
-# Spotify Clone
+# 🎧 Spotify Clone
 
-A Spotify-style music player built with React, Vite and Tailwind CSS.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-## Features
-- Sidebar and home page with albums and songs
-- Album pages
-- Play, pause, previous and next
-- Seek bar with current time and song length
+A music player that looks and works like Spotify's web app. Built to practise **React components, routing and shared state**.
 
-## Tech
-React 19, React Router, Vite, Tailwind CSS, ESLint
+![Spotify clone home screen](docs/screenshot.png)
 
-## Run it
-You need Node.js 18 or newer.
+---
 
-```bash
-npm install
-npm run dev
+## ✨ Features
+- 🏠 Home page with featured charts and popular songs
+- 💿 Album pages with track lists
+- ▶️ Play, pause, previous and next
+- ⏱️ Click-to-seek progress bar with time display
+- 🧭 Sidebar navigation and player bar that stay in place
+
+## 🧠 How it fits together
+
+```mermaid
+flowchart TD
+    P[🎛️ PlayerContext: current song and controls] --> S[Sidebar]
+    P --> D[Display: home and album pages]
+    P --> B[Player bar]
+    B --> A[🔊 audio element]
 ```
-Then open the address shown in the terminal (usually http://localhost:5173).
 
-Other commands: `npm run build`, `npm run preview`, `npm run lint`.
-
-## Project layout
+## 📂 Project structure
 ```
 src/
-  components/   Sidebar, Navbar, Player, Display, album and song cards
-  context/      PlayerContext (playback state and controls)
-  assets/       images, audio and song data (assets.js)
+  components/   ← screens and cards
+  context/      ← playback state and controls
+  assets/       ← images, audio and song data
 ```
 
-> A learning project. Not affiliated with Spotify.
+## 🚀 Run it
+**You need:** Node.js 18 or newer.
+```bash
+npm install
+npm run dev      # http://localhost:5173
+```
 
+> A learning project, not affiliated with Spotify.
 
-## Author
+---
 
-Annarapu Virupaksh ([@vickysaii](https://github.com/vickysaii))
+## 👨‍💻 Author
+
+**Annarapu Virupaksh (Vicky)**
+Generative AI · Agentic AI · Computer Vision
+GitHub: [@vickysaii](https://github.com/vickysaii)
+
+⭐ If this project helped you, give it a [star](https://github.com/vickysaii/Spotify-clone).
